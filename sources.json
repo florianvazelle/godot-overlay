@@ -8205,5 +8205,27 @@
       "url": "https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip",
       "version": "4.8-stable"
     }
+  },
+  "4.9-dev1": {
+    "aarch64-linux": {
+      "sha512": "6c430b3530ff67fbc63c58f3363230da6612180a8fcd25945f3816d631042c8261de59cc2f3b1f491f83108621c1ef8fd8b8db2af701546b028e0d9f0440ba0c",
+      "url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_linux.arm64.zip",
+      "version": "4.9-dev1"
+    },
+    "export_templates": {
+      "sha512": "2f8461ad74a3cf717be10d8a2cffa934f9fc0e654887f590928ea96f50f054fdf753b40611c8e309364f6d224048b6ed146c38663a7301b6b53fddd12d9cbb76",
+      "url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_export_templates.tpz",
+      "version": "4.9-dev1"
+    },
+    "i686-linux": {
+      "sha512": "b1af992c36175abf638435412d03cc7764892d3889cb121593421c93d03de7ce4960e36a5c72dff883e8adb1a52033f8ae3d131eb877a166660afc75fe5d7b9b",
+      "url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_linux.x86_32.zip",
+      "version": "4.9-dev1"
+    },
+    "x86_64-linux": {
+      "sha512": "55d05b2edc6300a82a64ed1aecc7d5b4c06c0f67690ae6ae6e2ada2591409fb5cc05588737261fa988bca1e6ea5ffbb1cf5da75b5e7918556fb8a016a98f122d",
+      "url": "https://github.com/godotengine/godot-builds/releases/download/4.9-dev1/Godot_v4.9-dev1_linux.x86_64.zip",
+      "version": "4.9-dev1"
+    }
   }
 }
